@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tec Mugarte | Miel y Equipo Apícola</title>
+  <meta name="description" content="Tec Mugarte: negocio familiar de Opichén, Yucatán, dedicado a la apicultura. Venta de miel pura en varias presentaciones y equipo apícola de calidad.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="img/Logo_Tec_MugarteM.png" type="image/png">
+</head>
+<body>
+
+  <!-- =========================
+       HEADER
+       ========================= -->
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo">
+        <img src="img/Logo_Tec_MugarteM.png" alt="Tec Mugarte - Miel y Equipo Apícola">
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#miel">Miel</a></li>
+        <li><a href="#productos">Productos Apícolas</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    </nav>
+  </header>
+
+  <!-- =========================
+       HERO CON CARRUSEL
+       ========================= -->
+  <section id="inicio" class="hero">
+    <div class="carousel" id="carousel">
+
+      <!-- Slide 1 -->
+      <div class="slide active" style="background-image: url('img/abejasMiel.jpg');">
+        <div class="slide-overlay">
+          <h1>Miel Pura de Nuestra Familia</h1>
+          <p>Cosechada con pasión y tradición en <strong>Opichén, Yucatán</strong>.</p>
+          <a href="#miel" class="btn">Ver Miel</a>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="slide" style="background-image: url('img/Velo.jpg');">
+        <div class="slide-overlay">
+          <h1>Equipo Apícola de Calidad</h1>
+          <p>Ahumadores, velos y guantes para tu colmena.</p>
+          <a href="#productos" class="btn">Ver Productos</a>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="slide" style="background-image: url('img/FamTec.jpeg');">
+        <div class="slide-overlay">
+          <h1>Tec Mugarte</h1>
+          <p>Orgullosamente de Opichén, Yucatán. Tradición familiar en cada producto.</p>
+          <a href="#contacto" class="btn">Contáctanos</a>
+        </div>
+      </div>
+
+      <!-- Controles -->
+      <button class="carousel-btn prev" id="prevBtn" aria-label="Anterior">❮</button>
+      <button class="carousel-btn next" id="nextBtn" aria-label="Siguiente">❯</button>
+
+      <!-- Indicadores -->
+      <div class="carousel-dots" id="carouselDots">
+        <span class="dot active" data-index="0"></span>
+        <span class="dot" data-index="1"></span>
+        <span class="dot" data-index="2"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       SECCIÓN 1: MIEL
+       ========================= -->
+  <section id="miel" class="productos seccion-miel">
+    <h2>Nuestra Miel</h2>
+    <p class="section-subtitle">
+      Miel pura de abeja en distintas presentaciones. Elige el tamaño ideal para ti.
+    </p>
+
+    <div class="miel-grid">
+
+      <!-- DESTACADAS -->
+      <div class="card-miel destacada">
+        <div class="img-container">
+          <img src="img/Miel70.jpeg" alt="Miel presentación grande" loading="lazy">
+        </div>
+        <div class="card-info">
+          <h3>Miel Grande</h3>
+          <p>Botella grande de miel pura, ideal para compartir en familia.</p>
+          <div class="precio-tag">$70</div>
+        </div>
+      </div>
+
+      <div class="card-miel destacada">
+        <div class="img-container">
+          <img src="img/MielAlargada.jpeg" alt="Miel botella alargada" loading="lazy">
+        </div>
+        <div class="card-info">
+          <h3>Botella Alargada</h3>
+          <p>Presentación alargada de miel pura, rendidora y práctica.</p>
+          <div class="precio-tag">$70</div>
+        </div>
+      </div>
+
+      <!-- NORMALES -->
+      <div class="card-miel">
+        <div class="img-container">
+          <img src="img/Miel50.jpeg" alt="Miel frasco grande" loading="lazy">
+        </div>
+        <div class="card-info">
+          <h3>Frasco Grande</h3>
+          <p>Frasco de vidrio de gran capacidad, 100% natural.</p>
+          <div class="precio-tag">$50</div>
+        </div>
+      </div>
+
+      <div class="card-miel">
+        <div class="img-container">
+          <img src="img/Miel40Clasica.jpeg" alt="Botella familiar de miel" loading="lazy">
+        </div>
+        <div class="card-info">
+          <h3>Botella Familiar</h3>
+          <p>Botella grande de miel pura.</p>
+          <div class="precio-tag">$40</div>
+        </div>
+      </div>
+
+      <div class="card-miel">
+        <div class="img-container">
+          <img src="img/MielClasica40.jpeg" alt="Miel botella clásica" loading="lazy">
+        </div>
+        <div class="card-info">
+          <h3>Botella Clásica</h3>
+          <p>Presentación clásica de miel pura.</p>
+          <div class="precio-tag">$40</div>
+        </div>
+      </div>
+
+      <div class="card-miel">
+        <div class="img-container">
+          <img src="img/Miel40Cuadrada.jpeg" alt="Miel botella cuadrada" loading="lazy">
+        </div>
+        <div class="card-info">
+          <h3>Botella Cuadrada</h3>
+          <p>Presentación cuadrada de miel pura.</p>
+          <div class="precio-tag">$40</div>
+        </div>
+      </div>
+
+      <div class="card-miel">
+        <div class="img-container">
+          <img src="img/Miel35.jpeg" alt="Miel botella mediana" loading="lazy">
+        </div>
+        <div class="card-info">
+          <h3>Botella Mediana</h3>
+          <p>Presentación mediana de miel pura.</p>
+          <div class="precio-tag">$35</div>
+        </div>
+      </div>
+
+      <div class="card-miel">
+        <div class="img-container">
+          <img src="img/Frasco25.jpeg" alt="Miel frasco pequeño" loading="lazy">
+        </div>
+        <div class="card-info">
+          <h3>Frasco Pequeño</h3>
+          <p>Frasquito hexagonal de miel pura.</p>
+          <div class="precio-tag">$25</div>
+        </div>
+      </div>
+
+      <div class="card-miel">
+        <div class="img-container">
+          <img src="img/MielBotella25.jpeg" alt="Miel botella pequeña" loading="lazy">
+        </div>
+        <div class="card-info">
+          <h3>Botella Pequeña</h3>
+          <p>Presentación pequeña de miel pura.</p>
+          <div class="precio-tag">$25</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================
+       SECCIÓN 2: PRODUCTOS APÍCOLAS
+       ========================= -->
+  <section id="productos" class="productos seccion-apicolas">
+    <h2>Productos Apícolas</h2>
+    <p class="section-subtitle">Equipo y accesorios para apicultores.</p>
+
+    <div class="productos-grid">
+
+      <div class="card">
+        <img src="img/Ahumador.png" alt="Ahumador apícola" loading="lazy">
+        <h3>Ahumador</h3>
+        <p>Ahumador de acero para manejo seguro de colmenas.</p>
+        <span class="precio">$280</span>
+      </div>
+
+      <div class="card">
+        <img src="img/Velo.png" alt="Velo apícola" loading="lazy">
+        <h3>Velo</h3>
+        <p>Velo protector para apicultores, cómodo y resistente.</p>
+        <span class="precio">$160</span>
+      </div>
+
+      <div class="card">
+        <img src="img/aguantes.jpg" alt="Guantes apícolas" loading="lazy">
+        <h3>Guantes</h3>
+        <p>Guantes estándar para trabajo apícola.</p>
+        <span class="precio">$130</span>
+      </div>
+
+      <div class="card">
+        <img src="img/guantes-cuero.jpg" alt="Guantes de cuero" loading="lazy">
+        <h3>Guantes de Cuero</h3>
+        <p>Guantes de cuero reforzado, mayor protección.</p>
+        <span class="precio">$280</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================
+       NOSOTROS
+       ========================= -->
+  <section id="nosotros" class="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>
+      En <strong>Tec Mugarte</strong> somos un negocio familiar originario de
+      <strong>Opichén, Yucatán</strong>, dedicado con orgullo a la apicultura.
+      Nuestra historia nace del amor por las abejas y el campo yucateco, donde
+      generación tras generación hemos aprendido a cuidar las colmenas con
+      respeto, paciencia y dedicación.
+    </p>
+    <p>
+      De nuestras colmenas sale una miel pura, cosechada de forma artesanal y
+      directa, sin intermediarios. Además, compartimos nuestro conocimiento
+      ofreciendo equipo apícola de calidad —ahumadores, velos y guantes— para
+      que otros apicultores trabajen seguros y con confianza.
+    </p>
+    <p>
+      Cada frasco de miel y cada pieza de equipo lleva el sello de nuestra
+      familia: trabajo honesto, atención cercana y orgullo por nuestras raíces
+      yucatecas.
+    </p>
+  </section>
+
+  <!-- =========================
+       CONTACTO CON MAPA
+       ========================= -->
+  <section id="contacto" class="contacto">
+    <h2>Contáctanos</h2>
+    <p class="contacto-sub">
+      ¿Quieres hacer un pedido o tienes dudas? Escríbenos por WhatsApp o visítanos.
+    </p>
+
+    <a href="https://wa.me/5219996467121" class="btn-whatsapp" target="_blank" rel="noopener">
+      <span class="wa-icon">
+        <svg viewBox="0 0 32 32" width="22" height="22" fill="currentColor" aria-hidden="true">
+          <path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.1 1.6 5.9L4 29l8.3-1.6c1.7.9 3.6 1.4 5.7 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.7 0-3.3-.5-4.7-1.3l-.3-.2-4.9 1 1-4.8-.2-.3c-.9-1.5-1.4-3.2-1.4-5 0-5.5 4.5-10 10-10s10 4.5 10 10-4.5 10.6-9.5 10.6zm5.5-7.9c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1s-.2-.5 0-.7.3-.4.5-.6c.1-.2.2-.3.3-.5s.2-.4 0-.6c0-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6s1.2 3 1.3 3.2c.2.2 2.3 3.6 5.7 4.9 3.4 1.3 3.4.9 4 .8.6-.1 1.8-.7 2.1-1.5.3-.7.3-1.4.2-1.5s-.2-.2-.5-.3z"/>
+        </svg>
+      </span>
+      Escríbenos por WhatsApp
+    </a>
+
+    <div class="mapa-contenedor">
+      <a href="https://www.google.com/maps/place/C.+17+755,+97813+Opich%C3%A9n,+Yuc./@20.5530761,-89.8588958,19a,75y,18.23h,91.83t/data=!3m7!1e1!3m5!1s0w6RlSOZXVQj_-iVgA13uQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-1.8312282323398534%26panoid%3D0w6RlSOZXVQj_-iVgA13uQ%26yaw%3D18.22735406649258!7i16384!8i8192!4m6!3m5!1s0x8f56253094872047:0xc58c1d95fe7034c8!8m2!3d20.5531169!4d-89.8588293!16s%2Fg%2F11s9h_r_fd?entry=ttu" target="_blank" rel="noopener" title="Abrir en Google Maps">
+        <iframe
+          src="https://maps.google.com/maps?q=C.%2017%20755%2C%2097813%20Opich%C3%A9n%2C%20Yuc.&t=&z=18&ie=UTF8&iwloc=&output=embed"
+          width="100%"
+          height="350"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </a>
+      <p class="mapa-tip">Haz clic en el mapa para abrirlo en Google Maps</p>
+    </div>
+  </section>
+
+  <!-- =========================
+       FOOTER
+       ========================= -->
+  <footer class="footer">
+    <p>© 2026 Tec Mugarte | Miel y Equipo Apícola · Opichén, Yucatán. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

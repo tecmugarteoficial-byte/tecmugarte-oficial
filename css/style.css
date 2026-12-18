@@ -1,0 +1,647 @@
+:root {
+  --dorado: #D4A017;
+  --ambar: #FFBF00;
+  --marron: #5C4033;
+  --crema: #FFF8DC;
+  --oscuro: #2B1D14;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: var(--crema);
+  color: var(--oscuro);
+  line-height: 1.6;
+}
+
+/* =========================
+   HEADER
+   ========================= */
+.header {
+  background: var(--crema);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+.logo img {
+  height: 70px;
+  width: auto;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--marron);
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--dorado);
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: var(--marron);
+  padding: 5px 10px;
+}
+
+/* =========================
+   HERO / CARRUSEL
+   ========================= */
+.hero {
+  position: relative;
+  height: 75vh;
+  min-height: 450px;
+  overflow: hidden;
+}
+
+.carousel {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slide.active {
+  opacity: 1;
+  z-index: 1;
+}
+
+.slide-overlay {
+  background: rgba(0, 0, 0, 0.55);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  color: #fff;
+}
+
+.slide-overlay h1 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+  color: var(--ambar);
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+
+.slide-overlay p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+  max-width: 650px;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+}
+
+.btn {
+  display: inline-block;
+  background: var(--ambar);
+  color: var(--oscuro);
+  padding: 12px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.btn:hover {
+  background: var(--dorado);
+  transform: scale(1.05);
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.4);
+  color: #fff;
+  border: none;
+  font-size: 26px;
+  padding: 10px 14px;
+  cursor: pointer;
+  z-index: 10;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.carousel-btn:hover {
+  background: rgba(0,0,0,0.7);
+}
+
+.carousel-btn.prev { left: 15px; }
+.carousel-btn.next { right: 15px; }
+
+.carousel-dots {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 10;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.5);
+  cursor: pointer;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.dot.active {
+  background: var(--ambar);
+  transform: scale(1.3);
+}
+
+/* =========================
+   PRODUCTOS
+   ========================= */
+.productos {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.productos h2,
+.nosotros h2,
+.contacto h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: var(--marron);
+}
+
+.section-subtitle {
+  color: var(--marron);
+  margin-bottom: 40px;
+  font-size: 1.05rem;
+  opacity: 0.85;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.seccion-miel {
+  background: var(--crema);
+}
+
+.seccion-apicolas {
+  background: #fffaf0;
+}
+
+/* =========================
+   MIEL
+   ========================= */
+.miel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: auto;
+  padding: 10px;
+}
+
+.card-miel {
+  background: #fffdf5;
+  border: 2px solid #f0e0b0;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 6px 18px rgba(92, 64, 51, 0.08);
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.card-miel:hover {
+  transform: translateY(-8px);
+  border-color: var(--dorado);
+  box-shadow: 0 12px 25px rgba(212, 160, 23, 0.25);
+}
+
+.card-miel.destacada {
+  grid-column: span 2;
+  flex-direction: row;
+  align-items: center;
+  background: linear-gradient(135deg, #fffdf5, #ffefc2);
+}
+
+.card-miel.destacada .img-container {
+  width: 45%;
+  height: 220px;
+}
+
+.card-miel.destacada .card-info {
+  width: 55%;
+  text-align: left;
+  padding: 20px 25px;
+}
+
+.img-container {
+  width: 100%;
+  height: 190px;
+  background: radial-gradient(circle, #ffffff 60%, #fff6d6 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+}
+
+.img-container img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  transition: transform 0.35s ease;
+}
+
+.card-miel:hover .img-container img {
+  transform: scale(1.08);
+}
+
+.card-info {
+  padding: 15px 20px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.card-info h3 {
+  color: var(--marron);
+  font-size: 1.15rem;
+  margin-bottom: 6px;
+}
+
+.card-info p {
+  font-size: 0.9rem;
+  color: #6b5548;
+  margin-bottom: 12px;
+  flex-grow: 1;
+}
+
+.precio-tag {
+  background: linear-gradient(135deg, var(--ambar), var(--dorado));
+  color: var(--oscuro);
+  font-weight: 800;
+  font-size: 1.2rem;
+  padding: 6px 20px;
+  border-radius: 30px;
+  box-shadow: 0 3px 8px rgba(212, 160, 23, 0.4);
+  display: inline-block;
+}
+
+/* =========================
+   PRODUCTOS APÍCOLAS
+   ========================= */
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+
+.card h3 {
+  color: var(--marron);
+  margin-bottom: 10px;
+}
+
+.precio {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: var(--dorado);
+  font-size: 1.3rem;
+}
+
+/* =========================
+   NOSOTROS
+   ========================= */
+.nosotros {
+  background: var(--marron);
+  color: var(--crema);
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.nosotros h2 {
+  color: var(--ambar);
+  margin-bottom: 20px;
+}
+
+.nosotros p {
+  max-width: 750px;
+  margin: 0 auto 18px;
+  font-size: 1.08rem;
+  line-height: 1.7;
+}
+
+/* =========================
+   CONTACTO CON MAPA
+   ========================= */
+.contacto {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contacto-sub {
+  margin-bottom: 25px;
+  font-size: 1.05rem;
+  color: var(--marron);
+}
+
+.btn-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(135deg, #25D366, #1ebe57);
+  color: white;
+  font-weight: bold;
+  font-size: 1.05rem;
+  padding: 14px 34px;
+  border-radius: 50px;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(37, 211, 102, 0.45);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  margin-bottom: 35px;
+}
+
+.btn-whatsapp:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 10px 24px rgba(37, 211, 102, 0.6);
+  background: linear-gradient(135deg, #1ebe57, #17a74a);
+}
+
+.wa-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mapa-contenedor {
+  max-width: 800px;
+  margin: auto;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(92, 64, 51, 0.15);
+  border: 2px solid #f0e0b0;
+}
+
+.mapa-contenedor iframe {
+  display: block;
+  width: 100%;
+  height: 350px;
+}
+
+.mapa-tip {
+  background: var(--marron);
+  color: var(--crema);
+  text-align: center;
+  font-size: 0.85rem;
+  padding: 8px;
+  margin: 0;
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+.footer {
+  background: var(--oscuro);
+  color: var(--crema);
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 10px 15px;
+  }
+
+  .logo img {
+    height: 45px;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: var(--crema);
+    position: absolute;
+    top: 65px;
+    right: 0;
+    width: 200px;
+    padding: 15px 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    border-radius: 0 0 0 15px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li {
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(92, 64, 51, 0.1);
+  }
+
+  .nav-links li:last-child {
+    border-bottom: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .hero {
+    height: 60vh;
+    min-height: 380px;
+  }
+
+  .slide-overlay h1 {
+    font-size: 1.9rem;
+  }
+
+  .slide-overlay p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+  }
+
+  .carousel-btn {
+    font-size: 20px;
+    padding: 8px 10px;
+  }
+
+  /* Miel en 2 columnas en celular */
+  .miel-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 5px;
+  }
+
+  /* Destacadas ocupan todo el ancho */
+  .card-miel.destacada {
+    grid-column: span 2;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .card-miel.destacada .img-container,
+  .card-miel.destacada .card-info {
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+  }
+
+  .card-miel.destacada .img-container {
+    height: 180px;
+  }
+
+  .card-miel.destacada .card-info {
+    padding-top: 0;
+  }
+
+  .img-container {
+    height: 150px;
+    padding: 10px;
+  }
+
+  .card-info {
+    padding: 12px 10px 15px;
+  }
+
+  .card-info h3 {
+    font-size: 0.95rem;
+  }
+
+  .card-info p {
+    font-size: 0.78rem;
+    margin-bottom: 8px;
+  }
+
+  .precio-tag {
+    font-size: 1rem;
+    padding: 5px 14px;
+  }
+
+  /* Productos apícolas en 2 columnas */
+  .productos-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .card {
+    padding: 12px;
+  }
+
+  .card img {
+    height: 120px;
+    margin-bottom: 10px;
+    padding: 5px;
+  }
+
+  .card h3 {
+    font-size: 1rem;
+  }
+
+  .card p {
+    font-size: 0.8rem;
+  }
+
+  .precio {
+    font-size: 1.1rem;
+  }
+
+  .productos,
+  .nosotros,
+  .contacto {
+    padding: 45px 15px;
+  }
+
+  .productos h2,
+  .nosotros h2,
+  .contacto h2 {
+    font-size: 1.6rem;
+  }
+
+  .nosotros p {
+    font-size: 1rem;
+  }
+
+  .btn-whatsapp {
+    width: 100%;
+    justify-content: center;
+    padding: 14px 20px;
+  }
+
+  .mapa-contenedor iframe {
+    height: 280px;
+  }
+}
